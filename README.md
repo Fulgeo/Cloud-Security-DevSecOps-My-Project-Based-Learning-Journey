@@ -74,11 +74,3 @@ I deployed Nessus on a dedicated private EC2 instance and completed seven succes
 ## What I want readers to take away
 
 I don't want to present a polished configuration as if everything worked on the first try. For me, cloud security learning is also about **understanding failure modes**, testing assumptions with logs and packet captures, and knowing what a test does *not* prove.
-
-## Repository safety
-
-All configurations are **sanitized examples**. Never upload WireGuard or SSH private keys, CA private keys, real client configurations, AWS credentials, account identifiers, public endpoints, connection tokens, Nessus activation codes, packet captures, or sensitive DNS and session logs. Lab private CIDRs are shown to explain architecture. Costs and AWS availability vary by account and region.
-
-## Sharing
-
-A draft LinkedIn announcement is in [LINKEDIN_POST.md](LINKEDIN_POST.md). Feedback and constructive technical corrections are welcome.
